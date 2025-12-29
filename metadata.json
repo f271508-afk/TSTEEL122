@@ -1,0 +1,5 @@
+{
+  "name": "台灣鋼材單位重查詢助手",
+  "description": "提供台灣常用鋼材（H型鋼、I型鋼、C型鋼、角鋼、槽鋼、鋼板、鋼筋）之單位重查詢與智慧計算功能，整合 Gemini AI 提供專業建築鋼材建議。",
+  "requestFramePermissions": []
+}
